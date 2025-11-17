@@ -42,20 +42,44 @@ sap.ui.jsview("ui5.quickstart.InvoiceView", {
     
     });
 
-    var oList = new sap.m.List({
-      headerText: "Invoice List",
-      items: {
-        path: "invoice>/Invoices",
-        // template: new sap.m.StandardListItem({
-        //   title: "{invoice>Quantity} x {invoice>ProductName}",
-        //   description:
-        //     "Quantity: {invoice>Quantity}, Price: {invoice>ExtendedPrice}",
-        //   info: "{invoice>Status}",
+  var oList = new sap.m.List({
+  id: oView.createId("invoiceList"),
+  headerText: "Invoice List",
 
-        // }),
-        template: oTemplate,
-      },
+  // Group Header (REQUIRED for grouping to show)
+  groupHeaderFactory: function (oGroup) {
+    return new sap.m.GroupHeaderListItem({
+      title: oGroup.key,
+      upperCase: false
     });
+  },
+
+  headerToolbar: new sap.m.Toolbar({
+    content: [
+      new sap.m.Title({
+        text: "{i18n>invoiceListTitle}"
+      }),
+      new sap.m.ToolbarSpacer(),
+      new sap.m.SearchField({
+        width: "50%",
+        search: oController.onFilterInvoices.bind(oController)
+      })
+    ]
+  }),
+
+  items: {
+    path: "invoice>/Invoices",
+    sorter: new sap.ui.model.Sorter(
+      "ShipperName",          // field to sort by
+      false,                  // ascending
+      function (oContext) {   // grouping function
+        return oContext.getProperty("ShipperName");
+      }
+    ),
+    template: oTemplate
+  }
+});
+
 
     return new sap.m.Panel({
       headerText: "Invoices",
