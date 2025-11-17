@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Phenomenal Ui5</title>
+	<script id="sap-ui-bootstrap"
+		src="resources/sap-ui-core.js"
+		data-sap-ui-libs="sap.m"
+		data-sap-ui-compat-version="edge"
+		data-sap-ui-async="true"
+	
+		
+		data-sap-ui-resource-roots='{
+			"ui5.quickstart": "./"
+		}'
+		data-sap-ui-oninit="module:sap/ui/core/ComponentSupport"
+		>
+		
+	</script>
+</head>
+<body class="sapUiBody" id="content">
+	<div data-sap-ui-component data-name="ui5.quickstart" data-id="container" data-settings='{"id" : "quickstart"}'></div>
+</body>
+</html>
+
+	<!-- line written above is example of bootstrapping line no 11 -->
+
+	<!-- index.js removed as the logic can be implemented inside manifest.json directly -->
+	 	<!-- data-sap-ui-on-init="module:ui5/quickstart/index"  -->

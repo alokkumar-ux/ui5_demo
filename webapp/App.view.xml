@@ -1,0 +1,20 @@
+<mvc:View
+	controllerName="ui5.quickstart.App"
+	displayBlock="true"
+	xmlns="sap.m"
+	xmlns:mvc="sap.ui.core.mvc">
+	<App>
+		<Page title="My App">
+			<Button
+				text="Steady..."
+				press=".onPress"
+				type="Emphasized"
+				class="sapUiSmallMargin"/>
+		
+		 <Input
+      value="{/recipient/name}"
+      description="Hello {/recipient/name}"
+      valueLiveUpdate="true"
+      width="60%"/></Page>
+	</App>
+</mvc:View>
