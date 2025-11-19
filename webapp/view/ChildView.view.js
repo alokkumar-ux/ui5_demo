@@ -1,6 +1,6 @@
-sap.ui.jsview("ui5.quickstart.ChildView", {
+sap.ui.jsview("ui5.quickstart.view.ChildView", {
   getControllerName: function () {
-    return "ui5.quickstart.ChildView";
+    return "ui5.quickstart.controller.ChildView";
   },
 
   createContent: function (oController) {

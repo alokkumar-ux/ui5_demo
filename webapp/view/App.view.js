@@ -1,6 +1,6 @@
-sap.ui.jsview("ui5.quickstart.App", {
+sap.ui.jsview("ui5.quickstart.view.App", {
   getControllerName: function () {
-    return "ui5.quickstart.App";
+    return "ui5.quickstart.controller.App";
   },
 
   createContent: function (oController) {
@@ -51,16 +51,16 @@ sap.ui.jsview("ui5.quickstart.App", {
   //   }).addStyleClass("sapUiResponsiveMargin");
 
    
-  const oChildView = sap.ui.view({
-            id: this.createId("childView"), // ensures unique ID
-            viewName: "ui5.quickstart.ChildView",    // the child view name
-            type: sap.ui.core.mvc.ViewType.JS
-        });
-  const invoiceView = sap.ui.view({
-            id: this.createId("invoiceView"), // ensures unique ID
-            viewName: "ui5.quickstart.InvoiceView",    // the child view name
-            type: sap.ui.core.mvc.ViewType.JS
-        });
+    const oChildView = sap.ui.view({
+        id: this.createId("childView"), // ensures unique ID
+        viewName: "ui5.quickstart.view.ChildView",    // the child view name
+        type: sap.ui.core.mvc.ViewType.JS
+      });
+    const invoiceView = sap.ui.view({
+        id: this.createId("invoiceView"), // ensures unique ID
+        viewName: "ui5.quickstart.view.InvoiceView",    // the child view name
+        type: sap.ui.core.mvc.ViewType.JS
+      });
  // Create Page
     var oPage = new sap.m.Page({
       title: "My App",

@@ -1,7 +1,7 @@
-sap.ui.jsview("ui5.quickstart.InvoiceView", {
+sap.ui.jsview("ui5.quickstart.view.InvoiceView", {
   getControllerName: function () {
     //  var oBundle = this.getView().getModel("i18n").getResourceBundle();
-    return "ui5.quickstart.Invoice";
+    return "ui5.quickstart.controller.Invoice";
   },
   createContent: function () {
      var oView = this;

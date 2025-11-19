@@ -8,7 +8,7 @@ sap.ui.define(
   (Controller, MessageToast, JSONModel, ResourceModel) => {
     "use strict";
 
-    return Controller.extend("ui5.quickstart.ChildView", {
+    return Controller.extend("ui5.quickstart.controller.ChildView", {
       onPress() {
         // 		const oModel = this.getView().getModel();
         // const name = oModel.getProperty("/recipient/name");

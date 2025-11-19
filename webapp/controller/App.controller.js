@@ -6,7 +6,7 @@ sap.ui.define([
 ], (Controller, MessageToast,JSONModel,ResourceModel) => {
 	"use strict";
 
-	return Controller.extend("ui5.quickstart.App", {
+	return Controller.extend("ui5.quickstart.controller.App", {
 		//moved these code to component.js
 	// 	onInit:function (){ //onInit is one of SAPUI5’s lifecycle methods 	
 	// 		var oData = {

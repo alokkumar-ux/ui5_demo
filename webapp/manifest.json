@@ -3,7 +3,7 @@
   "sap.app": {
 	"id": "ui5.quickstart",
 	"type": "application",
-	"i18n": "i18n.properties",
+	"i18n": "i18n/i18n.properties",
 	"title": "{{appTitle}}",
 	"description": "{{appDescription}}",
 	"applicationVersion": {
@@ -29,7 +29,7 @@
   },
   "sap.ui5": {
 	"rootView": {
-		"viewName": "ui5.quickstart.App",
+		"viewName": "ui5.quickstart.view.App",
 		"type": "JS",
 		"id": "app"
 	},
@@ -40,15 +40,15 @@
 		"sap.m": {}
 	  }
 	},
-	"models": {
-	  "i18n": {
-		"type": "sap.ui.model.resource.ResourceModel",
-		"settings": {
-		  "bundleName": "ui5.quickstart.i18n",
-		  "supportedLocales": [""],
-		  "fallbackLocale": ""
-		}
-	  },
+		"models": {
+			"i18n": {
+				"type": "sap.ui.model.resource.ResourceModel",
+				"settings": {
+					"bundleName": "ui5.quickstart.i18n.i18n",
+					"supportedLocales": [""],
+					"fallbackLocale": ""
+				}
+			},
 	  "invoice": {
 		"dataSource": "invoiceRemote"
 	  }
